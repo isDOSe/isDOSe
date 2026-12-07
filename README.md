@@ -25,5 +25,3 @@
 ## 🌍 My website (spanish)
 - www.isdose.com
 - If you are a recruiter, you can find my cv at http://www.isdose.com/pdf
-
-<a href="https://whyphp.dev"><img src="https://img.shields.io/badge/Why_PHP-in_2026-7A86E8?style=for-the-badge&labelColor=18181b" alt="Why PHP in 2026"></a>
